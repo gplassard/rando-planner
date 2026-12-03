@@ -1,4 +1,4 @@
-import React, { useState, FC } from 'react';
+import { useState, FC } from 'react';
 import { EnvBanner } from './components/EnvBanner';
 import { Map } from './components/Map';
 import { RecapPanel } from './components/RecapPanel';

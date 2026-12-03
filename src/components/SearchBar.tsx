@@ -1,4 +1,4 @@
-import React, { FC, KeyboardEvent, useMemo, useRef, useState } from 'react';
+import { FC, KeyboardEvent, useMemo, useRef, useState } from 'react';
 import { search, SearchableRoute, SearchFilter, SearchResult } from '../lib/search';
 import { Station } from '../model/Station';
 import './SearchBar.scss';

@@ -3,7 +3,7 @@ import type { LatLng, Layer, LeafletMouseEvent, PopupEvent } from 'leaflet';
 import { divIcon, popup as leafletPopup, tooltip as leafletTooltip } from 'leaflet';
 import { leafletLayer, LineSymbolizer } from 'protomaps-leaflet';
 import type { JsonObject, PickedFeature } from 'protomaps-leaflet';
-import React, { FC, useEffect, useRef, useState } from 'react';
+import { FC, useEffect, useRef, useState } from 'react';
 import {
   LayerGroup,
   MapContainer,

@@ -1,4 +1,4 @@
-import React, { FC, FormEvent, useState } from 'react';
+import { FC, FormEvent, useState } from 'react';
 import { Itinerary, ItineraryHandlers } from '../model/Itinerary';
 import { SavedItinerary } from '../model/SavedItinerary';
 import './RecapPanel.scss';
