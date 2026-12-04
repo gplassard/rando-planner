@@ -1,4 +1,4 @@
-import React, { FC } from 'react';
+import { FC } from 'react';
 import { Itinerary } from '../model/Itinerary';
 import { Station } from '../model/Station';
 import './Timeline.scss';

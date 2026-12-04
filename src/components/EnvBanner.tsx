@@ -1,4 +1,4 @@
-import React, { FC, useMemo, useState } from 'react';
+import { FC, useMemo, useState } from 'react';
 import { detectEnvironment, Environment } from '../lib/environment';
 import './EnvBanner.scss';
 
