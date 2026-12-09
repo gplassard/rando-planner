@@ -26,7 +26,7 @@
     "data:prepare": "tsx scripts/data/prepare.ts"
   },
   "devDependencies": {
-    "@gplassard/projen-extensions": "^0.1.99",
+    "@gplassard/projen-extensions": "^0.1.103",
     "@stylistic/eslint-plugin": "^6.0.1",
     "@types/geojson": "^7946.0.16",
     "@types/leaflet": "^1.9.23",
@@ -41,7 +41,7 @@
     "eslint-import-resolver-typescript": "^4.4.5",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-unused-imports": "^4.4.1",
-    "projen": "^0.103.27",
+    "projen": "^0.105.24",
     "sass": "^1.108.2",
     "tsx": "^4.23.15",
     "typescript": "^6",
