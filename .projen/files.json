@@ -13,6 +13,7 @@
     ".github/workflows/deploy-website.yml",
     ".github/workflows/preview-website.yml",
     ".github/workflows/pull-request-lint.yml",
+    ".github/workflows/self-mutation.yml",
     ".github/workflows/update-data.yml",
     ".github/workflows/upgrade.yml",
     ".gitignore",
